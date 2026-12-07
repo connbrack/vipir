@@ -4,6 +4,8 @@
 
 Vim modal editing for the [pi](https://github.com/earendil-works/pi) prompt editor. Pure TypeScript inside pi: no nvim process and no external dependencies.
 
+vipir was coded agentically in pi itself: written, tested and refined by an AI coding agent running inside pi.
+
 ```
 -- NORMAL --   ciw  dap  yi(  :model  <Space>y  <C-d>
 ```
@@ -123,10 +125,6 @@ See [REQUIREMENTS.md](REQUIREMENTS.md) for the full behaviour spec, the code lay
 
 Macros (`q`/`@`), marks, ex ranges and `:s`.
 
-## How it was built
-
-vipir was coded agentically in pi itself: written, tested and refined by an AI coding agent running inside pi.
-
 ## License
 
-TBD
+[GPL-3.0](LICENSE)
