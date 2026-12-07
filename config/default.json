@@ -1,0 +1,43 @@
+{
+	"leader": "<Space>",
+	"timeoutMs": 1000,
+	"escapeSequence": "jj",
+	"escapeTimeoutMs": 250,
+	"bindings": {
+		"normal": {
+			":": "vim:commandLine",
+			"<CR>": "vim:submit",
+			"<C-u>": "vim:scrollHalfPageUp",
+			"<C-d>": "vim:scrollHalfPageDown",
+			"<C-y>": "vim:scrollLineUp",
+			"<C-e>": "vim:scrollLineDown",
+			"<C-b>": "vim:scrollPageUp",
+			"<C-f>": "vim:scrollPageDown",
+			"<C-p>": "vim:historyPrevious",
+			"<C-n>": "vim:historyNext",
+			"<leader>y": "vim:enterCopyMode",
+			"<leader>s": "vim:abortAgent",
+			"<leader>m": "pi:/model",
+			"<leader>n": "pi:/new",
+			"<leader>t": "pi:/tree",
+			"<leader>r": "pi:/resume",
+			"<leader>c": "pi:/compact",
+			"<leader>?": "vim:showHelp"
+		},
+		"insert": {
+			"<CR>": "vim:newline",
+			"<C-p>": "vim:historyPrevious",
+			"<C-n>": "vim:historyNext",
+			"<C-u>": "vim:deleteToLineStart",
+			"<C-d>": "vim:noop"
+		},
+		"visual": {
+			":": "vim:commandLine",
+			"<C-u>": "vim:noop",
+			"<C-d>": "vim:noop",
+			"<C-e>": "vim:noop",
+			"<C-y>": "vim:noop"
+		}
+	},
+	"commands": {}
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+*.swp
+REQUIREMENTS.md
+requirements.md
